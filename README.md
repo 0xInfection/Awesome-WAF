@@ -3933,6 +3933,8 @@ User-Agent: Mozilla/4.0 (compatible; MSIE5.01; Windows NT)
 ### Management:
 - [AWS Firewall Factory](https://github.com/globaldatanet/aws-firewall-factory) - Deploy, update, and stage your WAFs while managing them centrally via FMS.
 - [WAF Rule Watch](https://ba-cybersecurity.com/radar/waf/) - A daily tracker of public WAF rule changelogs from Cloudflare, AWS Managed Rules, OWASP CRS, Google Cloud Armor, Azure WAF, Akamai, Imperva and WafCharm, showing which vendors publicly named each CISA KEV CVE; free, no signup, sources linked, raw data in data.json.
+- [aws-waf-wcu-check](https://github.com/mciver87/aws-waf-wcu-check) - Zero-dependency open-source CLI linter for AWS WAFv2 WebACL JSON exports: estimates WCU capacity (1,500 and Feb 2027 2,500 limits) and flags un-normalized `UriPath` allowlists, mixed-case `SingleHeader` rules, inverted `OversizeHandling` under `NotStatement`, and over-broad `/` allowlists.
+
 
 ## Blogs and Writeups
 > Many of the content mentioned above have been taken from some of the following excellent writeups.
