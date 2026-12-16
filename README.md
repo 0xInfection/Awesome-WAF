@@ -1041,6 +1041,30 @@ Wanna fingerprint WAFs? Lets see how.
     </tr>
     <tr>
         <td>
+            Ingrest Shield
+        </td>
+        <td>
+            <ul>
+                <li><b>Detectability: </b>Easy</li>
+                <li><b>Detection Methodology:</b></li>
+                <ul>
+                    <li>Browser challenges return <code>403</code> with a page titled <code>Checking your browser</code>, a <code>Shield</code> label and a script that posts to <code>/.ingrest/pow</code> with an <code>X-Ingrest-Pow</code> request header.</li>
+                    <li>A passed challenge sets the <code>ingrest_pow</code> cookie (<code>__Host-ingrest_pow</code> over HTTPS).</li>
+                    <li>Blocked requests return <code>403</code> with a page titled <code>Access denied</code> (the site owner can replace it).</li>
+                    <li>Blocked response page source contains:
+                    <ul>
+                        <li><code>HTTP 403</code> label.</li>
+                        <li><code>request {id} · {time}</code> footer.</li>
+                    </ul>
+                    </li>
+                    <li>Banned clients get <code>444</code> (connection closed with no response); rate limits answer <code>429</code>.</li>
+                    <li><code>Server</code> header is <code>nginx</code>.</li>
+                </ul>
+            </ul>
+        </td>
+    </tr>
+    <tr>
+        <td>
             Instart DX
         </td>
         <td>
