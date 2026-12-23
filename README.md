@@ -3254,7 +3254,7 @@ curl --ciphers <cipher> -G <test site> -d <payload with parameter>
 ### Abusing DNS History:
 - Often old historical DNS records provide information about the location of the site behind the WAF.
 - The target is to get the location of the site, so that we can route our requests directly to the site and not through the WAF.
-> __TIP:__ Some online services like [IP History](http://www.iphistory.ch/en/) and [DNS Trails](https://securitytrails.com/dns-trails) come to the rescue during the recon process.  
+> __TIP:__ Some online services like [IP History](http://www.iphistory.ch/en/), [DNS Trails](https://securitytrails.com/dns-trails) and [WhoisFreaks DNS History](https://whoisfreaks.com/tools/dns/history/lookup) come to the rescue during the recon process.  
 
 __Tool__: [bypass-firewalls-by-DNS-history](https://github.com/vincentcox/bypass-firewalls-by-DNS-history)
 ```
