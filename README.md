@@ -108,6 +108,29 @@ Wanna fingerprint WAFs? Lets see how.
     </tr>
     <tr>
         <td>
+            Aegis WAF
+        </td>
+        <td>
+            <ul>
+                <li><b>Detectability: </b>Easy</li>
+                <li><b>Detection Methodology:</b></li>
+                <ul>
+                    <li>Blocked requests return <code>403</code> with a page titled <code>Request blocked</code> (the site owner can change the title); rate limits answer <code>429</code> with <code>Too many requests</code>.</li>
+                    <li>Blocked response page source contains:
+                    <ul>
+                        <li><code>The request could not be completed. No further detail is available.</code> text snippet.</li>
+                        <li><code>Request ID:</code> field with the same value as the <code>X-Request-ID</code> response header.</li>
+                    </ul>
+                    </li>
+                    <li>Browser challenges return <code>403</code> with an <code>X-Aegis-Challenge: required</code> response header, a page titled <code>Verify your request · Aegis WAF</code> and a form posting to <code>/.aegis/challenge/verify</code>.</li>
+                    <li>Challenges set the <code>__Host-aegis_challenge</code> cookie, and a passed one sets <code>__Host-aegis_clearance</code>.</li>
+                    <li>Requests for an unknown host name return <code>421</code> with the text <code>unknown hostname</code>.</li>
+                </ul>
+            </ul>
+        </td>
+    </tr>
+    <tr>
+        <td>
             aeSecure
         </td>
         <td>
