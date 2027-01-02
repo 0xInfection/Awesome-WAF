@@ -3932,6 +3932,7 @@ User-Agent: Mozilla/4.0 (compatible; MSIE5.01; Windows NT)
 ### Fingerprinting:
 - [WAFW00F](https://github.com/enablesecurity/wafw00f) - The ultimate WAF fingerprinting tool with the largest fingerprint database from [@EnableSecurity](https://github.com/enablesecurity).
 - [IdentYwaf](https://github.com/stamparm/identywaf) - A blind WAF detection tool which utlises a unique method of identifying WAFs based upon previously collected fingerprints by [@stamparm](https://github.com/stamparm).
+- [Sumlator](https://sumlator.com) - Free, zero-auth web stack and CDN/WAF fingerprinting search engine, CLI ([sumlator-cli](https://github.com/sumlator/sumlator-cli)), and MCP server querying passive HTTP headers, TLS chains, and edge signatures (Cloudflare, Akamai, Fastly, Imperva, Sucuri, AWS CloudFront) across 8.4M+ crawled sites.
 
 ### Testing:
 - [GoTestWAF](https://github.com/wallarm/gotestwaf) - A tool to test a WAF's detection logic and bypasses from [@wallarm](https://github.com/wallarm).
